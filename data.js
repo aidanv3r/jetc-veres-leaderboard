@@ -3933,6 +3933,249 @@ const MATCHES = [
       }
     ],
     "source": "form"
+  },
+  {
+    "id": "2026-12-02-sgl-01",
+    "date": "2026-12-02",
+    "sequence": 1,
+    "format": "singles",
+    "context": "league",
+    "line": 1,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Adam D'Anna"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Joao Luna"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          2
+        ]
+      },
+      {
+        "games": [
+          6,
+          1
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-02-sgl-02",
+    "date": "2026-12-02",
+    "sequence": 2,
+    "format": "singles",
+    "context": "league",
+    "line": 2,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Jonathan Jaffe"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Mauricio Camacho"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          2
+        ]
+      },
+      {
+        "games": [
+          6,
+          3
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-02-dbl-01",
+    "date": "2026-12-02",
+    "sequence": 3,
+    "format": "doubles",
+    "context": "league",
+    "line": 1,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Nick Velar"
+          },
+          {
+            "name": "Michael Adler"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Mario Vitiello"
+          },
+          {
+            "name": "Ruben Ojeda"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          2,
+          6
+        ]
+      },
+      {
+        "games": [
+          6,
+          0
+        ]
+      },
+      {
+        "games": [
+          1,
+          0
+        ],
+        "matchTiebreak": true,
+        "tiebreak": [
+          10,
+          8
+        ]
+      }
+    ],
+    "notes": "Third set was a match tiebreak, won 10-8.",
+    "source": "form"
+  },
+  {
+    "id": "2026-12-02-dbl-02",
+    "date": "2026-12-02",
+    "sequence": 4,
+    "format": "doubles",
+    "context": "league",
+    "line": 2,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Aidan Veres"
+          },
+          {
+            "name": "Will Kuehne"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Carlos Delgado"
+          },
+          {
+            "name": "Ceferino Estrada"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          4,
+          6
+        ]
+      },
+      {
+        "games": [
+          6,
+          2
+        ]
+      },
+      {
+        "games": [
+          0,
+          1
+        ],
+        "matchTiebreak": true
+      }
+    ],
+    "notes": "Third set was a match tiebreak, lost by JETC. Tiebreak points were not reported.",
+    "source": "form"
+  },
+  {
+    "id": "2026-12-02-dbl-03",
+    "date": "2026-12-02",
+    "sequence": 5,
+    "format": "doubles",
+    "context": "league",
+    "line": 3,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Patrick Rubenstein"
+          },
+          {
+            "name": "Juan Gomez"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Luis Hernandez"
+          },
+          {
+            "name": "Luis Ponce"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          3,
+          6
+        ]
+      },
+      {
+        "games": [
+          2,
+          6
+        ]
+      }
+    ],
+    "source": "form"
   }
 ];
 
@@ -5060,14 +5303,18 @@ const WANTED_MATCHUPS = {
     ["Jonathan Jaffe", "Adam D'Anna"],
     ["Jonathan Jaffe", "Kevin Rodengen"],
     ["Sterling Savill", "Carlos Gomez"],
-    ["Sterling Savill", "Adam D'Anna"]
+    ["Sterling Savill", "Adam D'Anna"],
+    ["Aidan Veres", "Sterling Savill"],
+    ["Carlos Gomez", "Adam D'Anna"],
+    ["Aidan Veres", "Carlos Gomez"]
   ],
   "doubles": [
     [["Sterling Savill", "Alec Bryant"], ["Will Kuehne", "Justin Legido"]],
-    [["Carlos Gomez", "Juan Gomez"], ["Logan Roschman", "Jonathan Jaffe"]]
+    [["Carlos Gomez", "Juan Gomez"], ["Logan Roschman", "Jonathan Jaffe"]],
+    [["Justin Legido", "Juan Gomez"], ["Aidan Veres", "Carlos Gomez"]]
   ]
 };
-const LAST_UPDATED = "Last update 11/24 9:52pm";
+const LAST_UPDATED = "Last update 12/2 9:20pm";
 
 // Ranks/order from the current published boards. These are used only for
 // movement arrows, deterministic tie-breaks, and the Compare view.
