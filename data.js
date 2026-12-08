@@ -4176,6 +4176,253 @@ const MATCHES = [
       }
     ],
     "source": "form"
+  },
+  {
+    "id": "2026-12-07-sgl-01",
+    "date": "2026-12-07",
+    "sequence": 1,
+    "format": "singles",
+    "context": "league",
+    "line": 1,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Michael Adler"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Mario Noriega"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          3,
+          6
+        ]
+      },
+      {
+        "games": [
+          4,
+          6
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-07-sgl-02",
+    "date": "2026-12-07",
+    "sequence": 2,
+    "format": "singles",
+    "context": "league",
+    "line": 2,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Justin Legido"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Jose Manuel Bertolo"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          6,
+          1
+        ]
+      },
+      {
+        "games": [
+          3,
+          6
+        ]
+      },
+      {
+        "games": [
+          0,
+          1
+        ],
+        "matchTiebreak": true,
+        "tiebreak": [
+          8,
+          10
+        ]
+      }
+    ],
+    "notes": "Third set was a match tiebreak, lost 8-10.",
+    "source": "form"
+  },
+  {
+    "id": "2026-12-07-dbl-01",
+    "date": "2026-12-07",
+    "sequence": 3,
+    "format": "doubles",
+    "context": "league",
+    "line": 1,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Aidan Veres"
+          },
+          {
+            "name": "Nick Velar"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Carlos Dominguez"
+          },
+          {
+            "name": "Sundaresh Ramnath"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          5,
+          7
+        ]
+      },
+      {
+        "games": [
+          4,
+          6
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-07-dbl-02",
+    "date": "2026-12-07",
+    "sequence": 4,
+    "format": "doubles",
+    "context": "league",
+    "line": 2,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Carlos Gomez"
+          },
+          {
+            "name": "Juan Gomez"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Enrique Guzman Barron Escobedo"
+          },
+          {
+            "name": "Jose Rios"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          1,
+          6
+        ]
+      },
+      {
+        "games": [
+          4,
+          6
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-07-dbl-03",
+    "date": "2026-12-07",
+    "sequence": 5,
+    "format": "doubles",
+    "context": "league",
+    "line": 3,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Will Kuehne"
+          },
+          {
+            "name": "Parker Long"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Saeid Sadoughi"
+          },
+          {
+            "name": "Andres Dominguez"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 1,
+    "sets": [
+      {
+        "games": [
+          6,
+          4
+        ]
+      },
+      {
+        "games": [
+          3,
+          6
+        ]
+      },
+      {
+        "games": [
+          0,
+          1
+        ],
+        "matchTiebreak": true,
+        "tiebreak": [
+          6,
+          10
+        ]
+      }
+    ],
+    "notes": "Third set was a match tiebreak, lost 6-10.",
+    "source": "form"
   }
 ];
 
@@ -5314,7 +5561,7 @@ const WANTED_MATCHUPS = {
     [["Justin Legido", "Juan Gomez"], ["Aidan Veres", "Carlos Gomez"]]
   ]
 };
-const LAST_UPDATED = "Last update 12/2 9:20pm";
+const LAST_UPDATED = "Last update 12/8 5:31am";
 
 // Ranks/order from the current published boards. These are used only for
 // movement arrows, deterministic tie-breaks, and the Compare view.
