@@ -5866,7 +5866,7 @@ const WANTED_MATCHUPS = {
     [["Justin Legido", "Juan Gomez"], ["Aidan Veres", "Carlos Gomez"]]
   ]
 };
-const LAST_UPDATED = "Last update 12/10 12:38am";
+const LAST_UPDATED = "Last update 12/11 11:56am";
 
 // Ranks/order from the current published boards. These are used only for
 // movement arrows, deterministic tie-breaks, and the Compare view.

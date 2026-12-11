@@ -140,9 +140,32 @@
       options = bundle;
     }
 
-    const asOf = options.asOf || options.AS_OF || "2026-10-31";
-    const currentRanks = options.currentPublishedRanks || options.CURRENT_PUBLISHED_RANKS || {};
+    const latestDate = matches.reduce(
+      (max, m) => (m.date && m.date > max ? m.date : max),
+      "1970-01-01"
+    );
+    const asOf = options.asOf || options.AS_OF || latestDate;
     const currentOrder = options.currentPublishedOrder || options.CURRENT_PUBLISHED_ORDER || {};
+    // Movement arrows: rank now vs rank 7 days before the latest result,
+    // recomputed from the match ledger on every publish so they can never
+    // go stale. A caller may still pass currentPublishedRanks to override.
+    let currentRanks = options.currentPublishedRanks || options.CURRENT_PUBLISHED_RANKS || null;
+    if (!currentRanks && !options._noPrevious && matches.length) {
+      const cutoff = new Date(latestDate + "T12:00:00Z");
+      cutoff.setUTCDate(cutoff.getUTCDate() - 7);
+      const cutoffStr = cutoff.toISOString().slice(0, 10);
+      const prevBoards = calculateBoards(
+        matches.filter((m) => m.date <= cutoffStr),
+        players,
+        { asOf: cutoffStr, currentPublishedOrder: currentOrder, _noPrevious: true }
+      );
+      currentRanks = {};
+      for (const board of Object.keys(prevBoards)) {
+        currentRanks[board] = {};
+        for (const e of prevBoards[board]) currentRanks[board][e.name] = e.rank;
+      }
+    }
+    currentRanks = currentRanks || {};
 
     const playerByName = new Map(players.map((p) => [p.name, p]));
     const isReg = (name) => playerByName.has(name);

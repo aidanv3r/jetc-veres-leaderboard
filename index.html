@@ -188,7 +188,7 @@ header p { margin: 0; font-size: 12.5px; }
     <p><strong>Score = Σ (points × final weight) ÷ Σ (final weight)</strong></p>
     <p>Players and pairings are ranked by this score, highest first. If a player or pairing has fewer than 10 results, the average is taken over the results that exist. Frequency of play does not add points.</p>
     <h3 style="font-size:15px; margin-bottom:6px;">5. Movement arrows and earlier results</h3>
-    <p>In the <strong>New boards</strong> view, green ↑ or red ↓ compares the new rank to the rank on the current published board.</p>
+    <p>Green ↑ or red ↓ compares the current rank to the rank <strong>7 days before the latest result</strong>. A player or pairing at the same rank as a week ago shows “—” (no arrow).</p>
     <p>Spring 2026 results may be shown in a player’s pop-up window under <strong>“Earlier results — not counted in this rating.”</strong> They are history only: they have no points and never change a score, a rank, or an adjustment.</p>
   </div>
   <div id="math-indiv" style="display:none;">
@@ -423,8 +423,6 @@ const NEW_BOARDS = JETCScoring.calculateBoards({
   matches: MATCHES,
   players: PLAYERS,
   historicalResults: HISTORICAL_RESULTS,
-  asOf: "2026-11-04",
-  currentPublishedRanks: CURRENT_PUBLISHED_RANKS,
   currentPublishedOrder: CURRENT_PUBLISHED_ORDER
 });
 const MATCH_BY_ID = new Map(MATCHES.map(m => [m.id, m]));
