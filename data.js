@@ -4728,6 +4728,93 @@ const MATCHES = [
     "source": "form",
     "line": 3,
     "notes": "Match tiebreak 7-10"
+  },
+  {
+    "id": "2026-12-12-dbl-01",
+    "date": "2026-12-12",
+    "sequence": 1,
+    "format": "doubles",
+    "context": "practice",
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Justin Legido"
+          },
+          {
+            "name": "Aidan Veres"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Alec Bryant"
+          },
+          {
+            "name": "Michael Adler"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          3
+        ]
+      },
+      {
+        "games": [
+          7,
+          5
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-12-dbl-02",
+    "date": "2026-12-12",
+    "sequence": 2,
+    "format": "doubles",
+    "context": "practice",
+    "completion": "single-set",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Michael Adler"
+          },
+          {
+            "name": "Justin Legido"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Aidan Veres"
+          },
+          {
+            "name": "Alec Bryant"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          1
+        ]
+      }
+    ],
+    "source": "form",
+    "notes": "Single set"
   }
 ];
 
@@ -5866,7 +5953,7 @@ const WANTED_MATCHUPS = {
     [["Justin Legido", "Juan Gomez"], ["Aidan Veres", "Carlos Gomez"]]
   ]
 };
-const LAST_UPDATED = "Last update 12/11 11:56am";
+const LAST_UPDATED = "Last update 12/12 10:06am";
 
 // Ranks/order from the current published boards. These are used only for
 // movement arrows, deterministic tie-breaks, and the Compare view.
