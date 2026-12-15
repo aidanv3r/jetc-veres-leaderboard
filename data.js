@@ -4815,6 +4815,53 @@ const MATCHES = [
     ],
     "source": "form",
     "notes": "Single set"
+  },
+  {
+    "id": "2026-12-14-sgl-01",
+    "date": "2026-12-14",
+    "sequence": 1,
+    "format": "singles",
+    "context": "practice",
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Aidan Veres"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Tyler Crowe"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          2,
+          6
+        ]
+      },
+      {
+        "games": [
+          7,
+          5
+        ]
+      },
+      {
+        "games": [
+          7,
+          5
+        ]
+      }
+    ],
+    "source": "form",
+    "notes": "Gladiator singles"
   }
 ];
 
@@ -5953,7 +6000,7 @@ const WANTED_MATCHUPS = {
     [["Justin Legido", "Juan Gomez"], ["Aidan Veres", "Carlos Gomez"]]
   ]
 };
-const LAST_UPDATED = "Last update 12/12 10:06am";
+const LAST_UPDATED = "Last update 12/14 9:24pm";
 
 // Ranks/order from the current published boards. These are used only for
 // movement arrows, deterministic tie-breaks, and the Compare view.
