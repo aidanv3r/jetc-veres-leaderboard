@@ -4862,6 +4862,182 @@ const MATCHES = [
     ],
     "source": "form",
     "notes": "Gladiator singles"
+  },
+  {
+    "id": "2026-12-16-sgl-01",
+    "date": "2026-12-16",
+    "sequence": 1,
+    "format": "singles",
+    "context": "league",
+    "line": 1,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Adam D'Anna"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "David Villalobos"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          3
+        ]
+      },
+      {
+        "games": [
+          7,
+          5
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-16-sgl-02",
+    "date": "2026-12-16",
+    "sequence": 2,
+    "format": "singles",
+    "context": "league",
+    "line": 2,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Carlos Gomez"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Antonio Diaz"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          4
+        ]
+      },
+      {
+        "games": [
+          6,
+          0
+        ]
+      }
+    ],
+    "source": "form"
+  },
+  {
+    "id": "2026-12-16-dbl-01",
+    "date": "2026-12-16",
+    "sequence": 3,
+    "format": "doubles",
+    "context": "league",
+    "line": 1,
+    "completion": "match",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Nick Velar"
+          },
+          {
+            "name": "Michael Adler"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Jesus Hidalgo"
+          },
+          {
+            "name": "Jonnattan Diaz"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          6,
+          3
+        ]
+      },
+      {
+        "games": [
+          6,
+          7
+        ]
+      },
+      {
+        "games": [
+          1,
+          0
+        ],
+        "matchTiebreak": true,
+        "tiebreak": [
+          10,
+          2
+        ]
+      }
+    ],
+    "source": "form",
+    "notes": "Match tiebreak 10-2; second-set tiebreak 3-7"
+  },
+  {
+    "id": "2026-12-16-sgl-03",
+    "date": "2026-12-16",
+    "sequence": 4,
+    "format": "singles",
+    "context": "practice",
+    "completion": "single-set",
+    "sides": [
+      {
+        "players": [
+          {
+            "name": "Aidan Veres"
+          }
+        ]
+      },
+      {
+        "players": [
+          {
+            "name": "Sterling Savill"
+          }
+        ]
+      }
+    ],
+    "winnerSide": 0,
+    "sets": [
+      {
+        "games": [
+          7,
+          5
+        ]
+      }
+    ],
+    "source": "form",
+    "notes": "Single set"
   }
 ];
 
@@ -6000,7 +6176,7 @@ const WANTED_MATCHUPS = {
     [["Justin Legido", "Juan Gomez"], ["Aidan Veres", "Carlos Gomez"]]
   ]
 };
-const LAST_UPDATED = "Last update 12/14 9:24pm";
+const LAST_UPDATED = "Last update 12/16 9:32pm";
 
 // Ranks/order from the current published boards. These are used only for
 // movement arrows, deterministic tie-breaks, and the Compare view.
